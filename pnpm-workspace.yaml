@@ -7,3 +7,22 @@ blockExoticSubdeps: true
 minimumReleaseAgeExclude:
   # Renovate security update: pnpm@11.8.0 || 11.11.0
   - pnpm@11.8.0 || 11.11.0
+
+catalogs:
+  runtime:
+    "@actions/core": 3.0.0
+
+  dev:
+    "@rollup/plugin-commonjs": 29.0.2
+    "@rollup/plugin-json": 6.1.0
+    "@rollup/plugin-node-resolve": 16.0.3
+    "@rollup/plugin-typescript": 12.3.0
+    oxfmt: 0.83.0
+    oxlint: 1.98.0
+    oxlint-tsgolint: 7.1.2000
+    rollup: 4.59.0
+    tslib: 2.8.1
+    typescript: 5.9.3
+
+  types:
+    "@types/node": 25.5.0
