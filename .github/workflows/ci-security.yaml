@@ -1,0 +1,25 @@
+name: GitHub Actions Security Analysis
+
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+    paths:
+      - ".github/workflows/**"
+  push:
+    branches:
+      - main
+      - "renovate/**"
+    paths:
+      - ".github/workflows/**"
+
+permissions: {}
+
+jobs:
+  zizmor:
+    uses: luxass/shared-workflows/.github/workflows/reusable-ci-security.yaml@d3e528b4eb1758e0d2ae2248283f0e0fef80d09c # v0.18.0
+    permissions:
+      contents: read
+      security-events: write
+      id-token: write
+      actions: read
